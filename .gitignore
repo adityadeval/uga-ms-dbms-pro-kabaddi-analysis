@@ -1,0 +1,13 @@
+.gradle/
+build/
+lib/build/
+lib/bin/
+.vscode/
+.idea/
+.DS_Store
+*.class
+.env
+__pycache__/
+.ipynb_checkpoints/
+venv/
+Dataset/
